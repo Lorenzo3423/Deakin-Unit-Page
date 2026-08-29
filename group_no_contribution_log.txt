@@ -1,0 +1,24 @@
+593ac14 - Imaad2604 - 2026-08-28 - added the logo
+170c801 - Imaad2604 - 2026-08-28 - comit
+3f1dd65 - JaithRajapaksha - 2026-08-25 - Add scheduled learning activities
+ee6d9b1 - JaithRajapaksha - 2026-08-07 - finalised merged unit details page
+63180b2 - JaithRajapaksha - 2026-08-07 - resolve merge conflict and merge add-table
+eab1f48 - Lorenzo3423 - 2026-08-07 - Merge pull request #3 from Lorenzo3423/Team-Leader
+ba86ebc - Lorenzo3423 - 2026-08-07 - Add hurdle requirement info
+1086403 - Lorenzo3423 - 2026-08-07 - Merge pull request #2 from Lorenzo3423/Team-Leader
+4f14670 - Lorenzo3423 - 2026-08-07 - Add unit content and fee link
+03a6889 - Imaad2604 - 2026-08-07 - Merge pull request #1 from Lorenzo3423/UI-Designer
+0936e8c - JaithRajapaksha - 2026-08-03 - add table
+a5eab0a - Imaad2604 - 2026-07-31 - Create logo.svg
+dd3e285 - azadehghn - 2023-03-27 - Update main.css
+49bcf51 - azadehghn - 2023-03-27 - Update index.html
+cda79a8 - azadehghn - 2023-03-27 - Delete logo.svg
+3feed37 - azadehghn - 2023-03-27 - Delete logo.png
+fea9c3e - azadehghn - 2023-03-26 - Merge branch 'add-header' add header
+20520bf - azadehghn - 2023-03-26 - add color
+f922655 - azadehghn - 2023-03-26 - add file
+5bfabcc - azadehghn - 2023-03-26 - add logo deakin
+f3348a5 - azadehghn - 2023-03-26 - update file
+0804188 - azadehghn - 2023-03-26 - add table
+aa1685e - azadehghn - 2023-03-26 - Add html and css files
+1811b82 - azadehghn - 2023-03-26 - Initial commit
